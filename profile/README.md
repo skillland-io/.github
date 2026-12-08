@@ -11,6 +11,9 @@ The score comes from public rules. Each rule quotes the official source it is ba
 | Repo | What it is |
 | --- | --- |
 | [skill-validator](https://github.com/skillland-io/skill-validator) | The rules and scoring, published as [`@skillland/validator`](https://www.npmjs.com/package/@skillland/validator). MIT. |
+| [mcp](https://github.com/skillland-io/mcp) | The MCP server behind [skillland.io/mcp](https://skillland.io/tools/mcp): validate a SKILL.md, explain a rule, search the index. Also runs locally as [`@skillland/mcp`](https://www.npmjs.com/package/@skillland/mcp). MIT. |
+| [skills](https://github.com/skillland-io/skills) | Agent skills that validate, fix and build SKILL.md files, also installable as the `skillwright` Claude Code plugin. |
+| [check-action](https://github.com/skillland-io/check-action) | GitHub Action that checks the skills in a repo on every push and pull request. |
 
 ### Check a skill
 
